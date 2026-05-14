@@ -60,7 +60,7 @@ export default function LandingPage() {
       }}
       title="Restoring Resilience. Protecting Infrastructure."
       description="Cotton Holdings, Inc. provides high-stakes disaster restoration, infrastructure support, and professional facility management on a global scale."
-      imageSrc="http://img.b2bpic.net/free-photo/photorealistic-scene-with-warehouse-logistics-operations_23-2151468906.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/photorealistic-scene-with-warehouse-logistics-operations_23-2151468906.jpg?_wi=1"
       imageAlt="Cotton Holdings operational site"
     />
   </div>
@@ -70,7 +70,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="A Legacy of Operational Excellence"
       description="With a focus on speed, safety, and precision, we serve public and private entities, providing specialized services during their most critical moments."
-      imageSrc="http://img.b2bpic.net/free-photo/business-professionals-watching-presentation-computer-monitor-together-discussing-project-sitting-workplace-pointing-display-business-communication-teamwork-concept_74855-11550.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/business-professionals-watching-presentation-computer-monitor-together-discussing-project-sitting-workplace-pointing-display-business-communication-teamwork-concept_74855-11550.jpg?_wi=1"
       imageAlt="Cotton Holdings team"
     />
   </div>
@@ -122,13 +122,13 @@ export default function LandingPage() {
         {
           title: "Disaster Restoration",
           description: "Large-scale mitigation and recovery services.",
-          imageSrc: "http://img.b2bpic.net/free-photo/paper-craft-art-cogs_53876-88560.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/paper-craft-art-cogs_53876-88560.jpg?_wi=1",
           buttonIcon: "Zap",
         },
         {
           title: "Environmental Remediation",
           description: "Strict compliance and hazard management.",
-          imageSrc: "http://img.b2bpic.net/free-photo/people-doing-community-service-by-collecting-trash-nature_23-2149109140.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/people-doing-community-service-by-collecting-trash-nature_23-2149109140.jpg?_wi=1",
           buttonIcon: "Shield",
         },
         {
@@ -168,7 +168,7 @@ export default function LandingPage() {
           name: "Jane Smith",
           handle: "@ops",
           testimonial: "Professional, efficient, and deeply dedicated team.",
-          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-scene-with-warehouse-logistics-operations_23-2151468906.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-scene-with-warehouse-logistics-operations_23-2151468906.jpg?_wi=2",
           imageAlt: "minimal tech brand logo",
         },
         {
@@ -176,7 +176,7 @@ export default function LandingPage() {
           name: "Bob Wilson",
           handle: "@lead",
           testimonial: "Unparalleled speed during our last infrastructure crisis.",
-          imageSrc: "http://img.b2bpic.net/free-photo/business-professionals-watching-presentation-computer-monitor-together-discussing-project-sitting-workplace-pointing-display-business-communication-teamwork-concept_74855-11550.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-professionals-watching-presentation-computer-monitor-together-discussing-project-sitting-workplace-pointing-display-business-communication-teamwork-concept_74855-11550.jpg?_wi=2",
           imageAlt: "minimal tech brand logo",
         },
         {
@@ -184,7 +184,7 @@ export default function LandingPage() {
           name: "Alice Brown",
           handle: "@safety",
           testimonial: "Their adherence to safety protocols is top notch.",
-          imageSrc: "http://img.b2bpic.net/free-photo/paper-craft-art-cogs_53876-88560.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/paper-craft-art-cogs_53876-88560.jpg?_wi=2",
           imageAlt: "minimal tech brand logo",
         },
         {
@@ -192,7 +192,7 @@ export default function LandingPage() {
           name: "Charlie Davis",
           handle: "@mgr",
           testimonial: "Reliable partner for all our facility needs.",
-          imageSrc: "http://img.b2bpic.net/free-photo/people-doing-community-service-by-collecting-trash-nature_23-2149109140.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/people-doing-community-service-by-collecting-trash-nature_23-2149109140.jpg?_wi=2",
           imageAlt: "minimal tech brand logo",
         },
       ]}
