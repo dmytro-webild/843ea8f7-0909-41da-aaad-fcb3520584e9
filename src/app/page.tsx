@@ -12,7 +12,7 @@ import MetricCardSeven from '@/components/sections/metrics/MetricCardSeven';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
-import { Linkedin, Twitter, Zap, Shield, Award, Star } from "lucide-react";
+import { Linkedin, Twitter, Zap, Shield, Award, Star, Heart, Target, Lightbulb } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -121,11 +121,11 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       faqs={[
-        { id: "1", title: "How quickly can you deploy?", content: "Our teams are prepared for rapid deployment 24/7." },
-        { id: "2", title: "What industries do you serve?", content: "We cover government, energy, logistics, and commercial sectors." },
+        { id: "1", title: "What are our Core Values?", content: "At Cotton Holdings, our core values are built on Passion, Integrity, and Excellence, driving every project we touch." },
+        { id: "2", title: "How do we ensure Safety?", content: "Safety is integrated into our operational culture through rigorous training and adherence to all environmental and industrial protocols." },
       ]}
-      title="Common Questions"
-      description="Key insights into our operational methodology."
+      title="Company Values & FAQs"
+      description="Learn more about our operational ethos and how we deliver world-class service."
       faqsAnimation="slide-up"
     />
   </div>
@@ -134,15 +134,15 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={true}
       background={{ variant: "gradient-bars" }}
-      text="Contact Cotton Holdings corporate headquarters at 888-295-8888 or email info@cottonholdings.com for emergency assistance."
-      buttons={[{ text: "Contact Us", href: "#" }]}
+      text="Cotton Holdings, Inc. Corporate Headquarters: 5441 Katy Hockley Rd, Katy, TX 77493. Emergency Support: 888-295-8888 | Email: info@cottonholdings.com"
+      buttons={[{ text: "Contact Our Team", href: "#" }]}
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterCard
       logoText="Cotton Holdings, Inc."
-      copyrightText="© 2025 Cotton Holdings, Inc. All rights reserved."
+      copyrightText="© 2025 Cotton Holdings, Inc. | Global Integrity and Excellence."
       socialLinks={[
         { icon: Linkedin, href: "#", ariaLabel: "LinkedIn" },
         { icon: Twitter, href: "#", ariaLabel: "Twitter" },
